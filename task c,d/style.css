@@ -1,0 +1,224 @@
+:root {
+  --bg: #e5e5e5;
+  --box-bg: #fff;
+  --border: #ccc;
+  --text-dark: #333;
+  --text-light: #666;
+  --btn-bg: #222;
+  --btn-hover: #000;
+}
+body {
+  font-family: Arial;
+  background: var(--bg);
+  margin: 0;
+  padding: 20px;
+  color: var(--text-dark);
+}
+.container {
+  background: var(--box-bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 4px;
+  overflow: hidden;
+}
+input[type="radio"], input[type="checkbox"] {
+  display: none;
+}
+.navbar nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  background: #f0f0f0;
+  padding: 12px 0;
+}
+.nav-item {
+  flex: 1;
+  text-align: center;
+  color: var(--text-dark);
+  padding: 14px 0;
+  font-weight: bold;
+  background: #e6e6e6;
+  border-right: 1px solid var(--border);
+  transition: background 0.3s;
+  cursor: pointer;
+}
+.nav-item:last-child {
+  border-right: none;
+}
+.nav-item:hover {
+  background: #d6d6d6;
+}
+#tab-home:checked ~ .navbar label[for="tab-home"],
+#tab-about:checked ~ .navbar label[for="tab-about"],
+#tab-services:checked ~ .navbar label[for="tab-services"],
+#tab-contact:checked ~ .navbar label[for="tab-contact"] {
+  background: var(--box-bg);
+  border-bottom: 2px solid var(--btn-bg);
+}
+.tab-content {
+  padding: 20px;
+}
+.content {
+  display: none;
+}
+#tab-home:checked ~ .tab-content .home-content,
+#tab-about:checked ~ .tab-content .about-content,
+#tab-services:checked ~ .tab-content .services-content,
+#tab-contact:checked ~ .tab-content .contact-content {
+  display: block;
+}
+.main-content-flex {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+}
+.hero-section {
+  flex: 3;
+  background: url("1.jpg") center/cover no-repeat;
+   background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken; 
+  position: relative;
+  min-height: 300px;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-overlay {
+  position: relative;
+  padding: 40px;
+}
+.hero-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero-overlay p {
+  font-size: 1rem;
+  max-width: 70%;
+  margin-bottom: 15px;
+}
+.more-text {
+  display: none;
+  margin-top: 10px;
+}
+#read-more-toggle:checked ~ .more-text {
+  display: block;
+}
+.read-more-btn {
+  background: var(--btn-bg);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 3px;
+  display: inline-block;
+  margin-top: 10px;
+}
+.read-more-btn:hover {
+  background: var(--btn-hover);
+}
+.pricing-aside {
+  flex: 1;
+  background: #f5f5f5;
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+.pricing-card {
+  background: #fff;
+  text-align: right;
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 4px;
+}
+.pricing-card h2 {
+  text-align: left;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+.price-tag {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.buy-now-btn {
+  background: var(--btn-bg);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.buy-now-btn:hover {
+  background: var(--btn-hover);
+}
+.features-section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+}
+.feature-card {
+  flex: 1;
+  min-width: 220px;
+  text-align: center;
+  background: #f9f9f9;
+  border: 1px solid var(--border);
+  padding: 40px 20px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+.feature-card i {
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+.feature-card h3 {
+  margin-bottom: 10px;
+  color: var(--text-dark);
+}
+.about-content,
+.services-content,
+.contact-content {
+  background: #fafafa;
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 6px;
+}
+.services-content ul {
+  list-style: disc;
+  margin-left: 20px;
+  line-height: 1.8;
+}
+.contact-content i {
+  margin-right: 8px;
+  color: var(--btn-bg);
+}
+@media (max-width: 768px) {
+  .navbar nav {
+    flex-direction: column;
+  }
+  .nav-item {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    width: 100%;
+  }
+  .main-content-flex {
+    flex-direction: column;
+  }
+  .pricing-aside {
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+  .features-section {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,185 @@
+
+:root 
+{
+  --navy: #1f3750;
+  --sky: #3498db;
+  --light-gray: #f7f9fc;
+  --text-dark: #2c3e50;
+  --section-white: #fff;
+  --border-soft: #e0e6ed;
+  --shadow-subtle: 0.125rem 0.1875rem 0.5rem rgba(31, 55, 80, 0.1);
+  --base-font-size: 16px;
+}
+html
+{
+  font-size: var(--base-font-size);
+  scroll-padding-top: 5rem;
+}
+body 
+{
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at top left, var(--light-gray), #e8eff6);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: var(--text-dark);
+  scroll-behavior: smooth;
+}
+nav 
+{
+  width: 95vw;
+  max-width: 1400px;
+  margin: 1.25rem auto;
+  background: linear-gradient(135deg, var(--navy), #3a5c7c);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav > ul
+{
+   list-style: none; 
+   padding: 0;
+   margin: 0;
+   display: flex;
+   justify-content: space-around;
+}
+nav > ul li a 
+{
+ display: block;
+ padding: 1rem 1.5rem;
+ text-decoration: none; 
+ color: #fff; 
+ font-weight: 600;
+ text-transform: uppercase;
+ transition: background-color 0.3s ease, transform 0.1s ease;
+} 
+nav > ul li a:visited
+{
+ color: yellow;
+}
+nav > ul li a:hover 
+{
+ background-color: rgba(255, 255, 255, 0.2);
+ transform: scale(1.05);
+} 
+nav > ul li a:active 
+{
+  background-color: black;
+  transform: scale(0.95);
+}
+body > div[id] 
+{
+  width: 95vw;
+  max-width: 1400px;
+  background: var(--section-white);
+  color: var(--text-dark);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-subtle);
+  border: 1px solid var(--border-soft);
+  margin-bottom: 2rem;
+}
+h2 
+{
+  color: var(--navy);
+  border-bottom: 2px solid var(--border-soft);
+  padding-bottom: 0.8rem;
+  font-size: 1.8rem;
+}
+h3::before 
+{
+  content: "◉ ";
+  color: var(--sky);
+}
+#home > p::first-letter 
+{
+  font-size: 3rem;
+  color: var(--sky);
+  font-weight: 800;
+  margin-right: 0.1rem;
+  float: left; 
+  line-height: 1;
+}
+#home > div:first-of-type 
+{
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+#home > div:nth-of-type(2)
+{
+  display: flex;
+  gap: 1.5rem;
+}
+#home > div:nth-of-type(2) > div
+{
+  background: #e8f4fb;           
+  border-left: 5px solid var(--sky);  
+  border-radius: 0.5rem;         
+  padding: 1rem;                  
+}
+#about > div:first-of-type 
+{
+  overflow: auto;
+}
+#about > div:first-of-type> img
+{
+  float: right;
+  width: 35%;
+  margin-left: 1.5rem;
+  border-radius: 0.5rem;
+}
+#about > div :first-of-type> p 
+{
+  width: 60%;
+  float: left;
+}
+#contactForm label,
+#contactForm input,
+#contactForm textarea
+{
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+#contactForm input,
+#contactForm textarea 
+{
+  padding: 0.9rem;
+  background-color: var(--light-gray);
+  border: 1px solid var(--border-soft);
+  border-radius: 0.5rem;
+  font-size: 1em;
+  color: var(--text-dark);
+}
+#contactForm input:focus,
+#contactForm textarea:focus 
+{
+  border-color: var(--sky);
+   outline: none;
+}
+#contactForm button 
+{
+  background-color: var(--sky);
+  color: white;
+  font-weight: 700;
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+#contactForm button:hover 
+{
+  background-color: #5dade2;
+  opacity: 0.95;
+}
+#contactForm button:active
+ {
+  transform: scale(0.98);
+}
+
